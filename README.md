@@ -15,6 +15,16 @@ code back.
 
 The name and logo are placeholders.
 
+![Overview: one worker, two builds running, one waiting with its reason, and recent results](docs/screenshots/overview.png)
+
+A worker's page shows which build holds which cores, and its history:
+
+![Workers page: core map coloured per build, memory and disk bars, and history charts](docs/screenshots/workers.png)
+
+Each build has its facts and live output:
+
+![Build page: status, cores, reserved memory and the streaming log](docs/screenshots/build.png)
+
 ## Quick start
 
 You need Docker (Docker Desktop, OrbStack or Colima on macOS; Docker Engine on
