@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
-  <title id="title">Q out</title>
-  <g id="symbol">
-    <path fill="none" stroke="#111111" stroke-width="44" d="M141.2 195.1 A78 78 0 1 1 195.1 141.2"/>
-    <rect fill="#111111" x="160" y="98" width="110" height="44" rx="8" transform="rotate(45 120 120)"/>
-  </g>
-</svg>

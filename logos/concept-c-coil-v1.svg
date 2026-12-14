@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
-  <title id="title">Coil</title>
-  <g id="symbol">
-    <path fill="none" stroke="#111111" stroke-width="32" stroke-linecap="round"
-          d="M32 32 H192 A32 32 0 0 1 192 96 H64 A32 32 0 0 0 64 160 H192 A32 32 0 0 1 192 224 H32"/>
-  </g>
-</svg>
